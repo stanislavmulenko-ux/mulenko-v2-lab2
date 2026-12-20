@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Муленко Станіслав Сергійович">
+  <title>Гід по Сонячній системі – Лабораторна робота №2</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Внутрішня таблиця стилів (контейнер style у секції заголовка) -->
+  <style>
+    .site-header h1 {
+      letter-spacing: 2px;
+      text-shadow: 0 0 12px #7aa7ff;
+    }
+    #intro strong {
+      color: #ffcf5c;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Гід по Сонячній системі</h1>
+    <nav class="menu">
+      <ul>
+        <li><a href="#intro">Вступ</a></li>
+        <li><a href="#planets">Планети</a></li>
+        <li><a href="#tabs-section">Довідник</a></li>
+        <li><a href="#club">Гурток</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="intro" class="card">
+      <h2>Вступ</h2>
+      <!-- Inline-стиль (атрибут style) -->
+      <p style="font-size: 18px; font-style: italic; color: #b9c7ff;">
+        Сонячна система – це Сонце та всі тіла, що обертаються навколо нього: вісім планет,
+        карликові планети, супутники, астероїди й комети.</p>
+      <p>Ця сторінка створена для астрономічного гуртка. Тут зібрано <strong>короткі
+        факти</strong> про планети, а також розклад найближчих спостережень у телескоп.</p>
+    </section>
+
+    <section id="planets" class="card clearfix">
+      <h2>Планети, які варто побачити</h2>
+      <article class="planet">
+        <div class="photo-box float-left">
+          <img src="images/mars.jpg" alt="Червона планета Марс" width="160" height="160">
+          <span class="badge">Видно взимку</span>
+        </div>
+        <h3>Марс</h3>
+        <p>Четверта планета від Сонця. Свій червоний колір Марс має завдяки оксиду заліза
+          на поверхні. На Марсі розташована найвища гора Сонячної системи – вулкан Олімп
+          заввишки близько 22 км. Дві маленькі луни планети називаються Фобос і Деймос.
+          У грудні та січні Марс добре помітний у вечірньому небі як яскрава помаранчева
+          «зірка», що не мерехтить.</p>
+      </article>
+      <article class="planet">
+        <div class="photo-box float-right">
+          <img src="images/saturn.jpg" alt="Сатурн з кільцями" width="160" height="160">
+          <span class="badge badge-gold">Кільця</span>
+        </div>
+        <h3>Сатурн</h3>
+        <p>Газовий гігант, відомий своїми кільцями з льоду та каменю. Густина Сатурна менша
+          за густину води, тож теоретично він міг би плавати у величезному океані. Навіть у
+          невеликий аматорський телескоп з збільшенням 50× кільця видно як тонкий еліпс навколо
+          диска планети, а поруч можна помітити найбільший супутник – Титан.</p>
+      </article>
+    </section>
+
+    <!-- Елемент з вкладками, що перемикаються (варіант 0) -->
+    <section id="tabs-section" class="card">
+      <h2>Довідник: вкладки</h2>
+      <div class="tabs">
+        <input type="radio" name="tabs" id="tab1" class="tab-input" checked>
+        <label for="tab1" class="tab-label">Газові гіганти</label>
+        <input type="radio" name="tabs" id="tab2" class="tab-input">
+        <label for="tab2" class="tab-label">Крижані гіганти</label>
+        <input type="radio" name="tabs" id="tab3" class="tab-input">
+        <label for="tab3" class="tab-label">Карликові планети</label>
+        <input type="radio" name="tabs" id="tab4" class="tab-input">
+        <label for="tab4" class="tab-label">Поради</label>
+
+        <div class="tab-panel" id="panel1">
+          <img src="images/jupiter.jpg" alt="Юпітер" width="110" height="110" class="float-left round">
+          <h3>Юпітер і Сатурн</h3>
+          <p>Найбільші планети системи складаються переважно з водню та гелію і не мають
+            твердої поверхні. Юпітер у 11 разів ширший за Землю, а його Велика червона пляма –
+            це шторм, більший за нашу планету.</p>
+        </div>
+        <div class="tab-panel" id="panel2">
+          <img src="images/neptune.jpg" alt="Нептун" width="110" height="110" class="float-left round">
+          <h3>Уран і Нептун</h3>
+          <p>Ці планети містять багато води, аміаку та метану у вигляді льоду. Метан поглинає
+            червоне світло, тому обидві планети мають блакитний колір. Уран обертається «лежачи
+            на боці» – його вісь нахилена майже на 98°.</p>
+        </div>
+        <div class="tab-panel" id="panel3">
+          <img src="images/pluto.jpg" alt="Плутон" width="110" height="110" class="float-left round">
+          <h3>Плутон, Церера, Ерида</h3>
+          <p>У 2006 році Міжнародний астрономічний союз переніс Плутон до категорії карликових
+            планет. Такі тіла мають кулясту форму, але не «розчистили» свою орбіту від інших
+            об&rsquo;єктів. Церера – найбільше тіло поясу астероїдів.</p>
+        </div>
+        <div class="tab-panel" id="panel4">
+          <h3>Як підготуватися до спостереження</h3>
+          <ul class="tips">
+            <li>Виносьте телескоп на вулицю за 30 хвилин до початку, щоб оптика охолола.</li>
+            <li>Обирайте місце подалі від вуличних ліхтарів.</li>
+            <li>Використовуйте червоний ліхтарик, щоб очі не втрачали темнової адаптації.</li>
+            <li>Перевіряйте прогноз хмарності напередодні.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="club" class="card">
+      <h2>Розклад гуртка</h2>
+      <table class="schedule">
+        <thead>
+          <tr><th>Дата</th><th>Об&rsquo;єкт</th><th>Місце</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>24.12</td><td>Юпітер і його супутники</td><td>Дах корпусу «Z»</td></tr>
+          <tr><td>08.01</td><td>Туманність Оріона</td><td>Парк Горького</td></tr>
+          <tr><td>21.01</td><td>Сатурн на заході</td><td>Дах корпусу «Z»</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Фіксоване позиціонування -->
+  <div class="fixed-note">Наступне спостереження: <b>24 грудня, 19:00</b></div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Муленко Станіслав, КІУКІу-25-1. Лабораторна робота №2 (CSS, варіант 0).</p>
+  </footer>
+</body>
+</html>

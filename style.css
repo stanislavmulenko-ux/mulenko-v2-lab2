@@ -1,0 +1,261 @@
+/* Зовнішня таблиця стилів – Гід по Сонячній системі */
+
+/* Скидання стилів і селектори тегів */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #e6e9f5;
+  background: #0b1026;
+}
+
+h2 {
+  margin-top: 0;
+  color: #9fc0ff;
+  border-bottom: 2px solid #2c3a6b;
+  padding-bottom: 6px;
+}
+
+h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+}
+
+a {
+  color: #ffcf5c;
+}
+
+/* Шапка і горизонтальне меню на основі float */
+.site-header {
+  background: linear-gradient(90deg, #131a3d, #23306b);
+  padding: 16px 32px;
+  overflow: hidden;
+}
+
+.site-header h1 {
+  float: left;
+  margin: 0;
+  font-size: 28px;
+}
+
+.menu {
+  float: right;
+}
+
+.menu ul {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.menu li {
+  float: left;
+  margin-left: 6px;
+}
+
+.menu a {
+  display: block;
+  padding: 6px 14px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #e6e9f5;
+}
+
+.menu a:hover {
+  background: #ffcf5c;
+  color: #131a3d;
+}
+
+/* Основний контейнер та картки (селектори класів) */
+.container {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #151c3f;
+  border: 1px solid #2c3a6b;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 24px;
+}
+
+/* Обтікання (float) */
+.float-left {
+  float: left;
+  margin: 0 18px 10px 0;
+}
+
+.float-right {
+  float: right;
+  margin: 0 0 10px 18px;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.planet {
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+
+.round {
+  border-radius: 50%;
+}
+
+/* Відносне та абсолютне позиціонування */
+.photo-box {
+  position: relative;
+}
+
+.photo-box img {
+  display: block;
+  border-radius: 8px;
+}
+
+.badge {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  background: #d9534f;
+  color: #ffffff;
+}
+
+.badge-gold {
+  background: #c9a227;
+}
+
+/* Вкладки (варіант 0) */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tab-input {
+  position: absolute;
+  opacity: 0;
+}
+
+.tab-label {
+  padding: 10px 18px;
+  margin-right: 4px;
+  cursor: pointer;
+  background: #1e2754;
+  border: 1px solid #2c3a6b;
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  color: #b9c7ff;
+}
+
+.tab-label:hover {
+  background: #2a3670;
+}
+
+.tab-input:checked + .tab-label {
+  background: #ffcf5c;
+  color: #131a3d;
+  font-weight: bold;
+}
+
+.tab-input:focus-visible + .tab-label {
+  outline: 2px solid #ffffff;
+}
+
+.tab-panel {
+  display: none;
+  order: 1;
+  width: 100%;
+  min-height: 150px;
+  padding: 18px;
+  background: #1b2350;
+  border: 1px solid #2c3a6b;
+  border-radius: 0 8px 8px 8px;
+}
+
+#tab1:checked ~ #panel1,
+#tab2:checked ~ #panel2,
+#tab3:checked ~ #panel3,
+#tab4:checked ~ #panel4 {
+  display: block;
+}
+
+.tips li::marker {
+  color: #ffcf5c;
+}
+
+/* Таблиця розкладу */
+.schedule {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule th,
+.schedule td {
+  padding: 8px 12px;
+  border: 1px solid #2c3a6b;
+  text-align: left;
+}
+
+.schedule th {
+  background: #23306b;
+}
+
+.schedule tbody tr:nth-child(even) {
+  background: #1b2350;
+}
+
+/* Фіксований блок (position: fixed) */
+.fixed-note {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  padding: 10px 16px;
+  background: rgba(255, 207, 92, 0.95);
+  color: #131a3d;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  font-size: 14px;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 16px;
+  color: #8a93b8;
+  border-top: 1px solid #2c3a6b;
+}
+
+/* Адаптивність */
+@media (max-width: 700px) {
+  .site-header h1,
+  .menu,
+  .float-left,
+  .float-right {
+    float: none;
+  }
+
+  .float-right {
+    margin-left: 0;
+  }
+
+  .tab-label {
+    flex: 1 1 45%;
+    margin-bottom: 4px;
+    text-align: center;
+  }
+
+  .fixed-note {
+    left: 16px;
+    text-align: center;
+  }
+}
